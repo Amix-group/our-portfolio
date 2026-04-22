@@ -1,17 +1,31 @@
-import { div } from 'framer-motion/client'
-import React, { useState } from 'react'
+import React, { useEffect, useState } from 'react'
 import Navbar from './components/Navbar'
+import Hero from './components/Hero'
+import Services from './components/Services'
 
 const App = () => {
 
-  const[theme, setTheme] = useState(localStorage.getItem('theme') ? localStorage.
-    getItem('theme') : 'light'
+  const [lang, setLang] = useState(
+    localStorage.getItem('lang') ? localStorage.getItem('lang') : 'fr'
   )
 
+  useEffect(() => {
+    localStorage.setItem('lang', lang)
+    document.documentElement.lang = lang
+    document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr'
+  }, [lang])
+
+  useEffect(() => {
+    // Dark-only: force the `dark` class permanently.
+    document.documentElement.classList.add('dark')
+    localStorage.setItem('theme', 'dark')
+  }, [])
 
   return (
-    <div className='dark:bg-black relative'>
-      <Navbar theme={theme} setTheme={setTheme} />
+    <div className='relative dark:bg-black'>
+      <Navbar lang={lang} setLang={setLang} />
+      <Hero lang={lang} />
+      <Services />
     </div>
   )
 }

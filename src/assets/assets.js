@@ -1,16 +1,9 @@
 import logo from './logo.svg'
-
-import group_profile from './group_profile.png'
-import bgImage1 from './bgImage1.png'
-import bgImage2 from './bgImage2.png'
-import hero_img from './hero_img.png'
-
-import microsoft_logo from './microsoft_logo.png'
-import zoom_logo from './zoom_logo.png'
 import google_logo from './google_logo.svg'
 
 import marketing_icon from './marketing_icon.svg'
 import social_icon from './social_icon.svg'
+import web_icon from './web_icon.svg'
 
 import menu_icon from './menu_icon.svg'
 import menu_icon_dark from './menu_icon_dark.svg'
@@ -24,25 +17,19 @@ import twitter_icon from './twitter_icon.svg'
 import instagram_icon from './instagram_icon.svg'
 import linkedin_icon from './linkedin_icon.svg'
 
-import logo_dark from './logo.svg' // ⚠️ you don’t have logo_dark.svg, so reuse logo.svg
+import logo_dark from './logo1.png'
 
 import sun_icon from './sun_icon.svg'
 import moon_icon from './moon_icon.svg'
 
-// ✅ only existing logos
+
 export const company_logos = [
-  microsoft_logo,
-  zoom_logo,
   google_logo,
 ]
 
 const assets = {
   logo,
-  group_profile,
-  bgImage1,
-  bgImage2,
-  hero_img,
-
+  web_icon,
   marketing_icon,
   social_icon,
 
